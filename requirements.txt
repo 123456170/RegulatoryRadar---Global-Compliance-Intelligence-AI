@@ -1,0 +1,7 @@
+streamlit
+requests
+beautifulsoup4
+python-dotenv
+# For PDF if needed, but keep simple
+pypdf2
+# No API keys, so basic NLP or just placeholders
